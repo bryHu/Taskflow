@@ -10,7 +10,7 @@ import Buscador from "./components/Buscador";
 import Tema from "./components/Tema";
 import FechaHora from "./components/FechaHora";
 
-import useLocalStorage from "./hooks/useLocalStorage";
+import useLocalStorage from "./Hooks/useLocalStorage";
 
 function App() {
 
